@@ -1,0 +1,2 @@
+- [How to download and use the model](https://github.com/jzkelter/tabular-standards/wiki/How-do-download-and-use-the-model)
+- 
