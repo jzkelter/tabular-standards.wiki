@@ -3,3 +3,6 @@ To download and use the model, clone the git repo and open `Main Model> multifir
 
 ## Versions in published papers
 - To access the version of the model used in *Introducing Land Constraints to Macroeconomic Agent-based Models* for the Computational Social Science Society of the Americas 2022 conference, checkout commit [7bed4abbcb87a4069e06e36e2490e468a3f23522](https://github.com/jzkelter/tabular-standards/commit/7bed4abbcb87a4069e06e36e2490e468a3f23522)
+
+
+$S(t){ave}=mS{ave}(t-1)+(m-1)s(t)$
